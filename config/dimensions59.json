@@ -1,0 +1,715 @@
+{
+  "name": "Hyper59 dimensional basis",
+  "source_space": "3D ray position vec3 p",
+  "target_space": "59D latent procedural manifold",
+  "dimensions": [
+    {
+      "index": 0,
+      "label": "D01",
+      "role": "phase",
+      "frequency": 0.7788,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.8573,
+        -0.25631,
+        0.13121
+      ]
+    },
+    {
+      "index": 1,
+      "label": "D02",
+      "role": "strain",
+      "frequency": 1.1076,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.98215,
+        -0.98356,
+        -0.97853
+      ]
+    },
+    {
+      "index": 2,
+      "label": "D03",
+      "role": "shell",
+      "frequency": 1.4364,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.60645,
+        -0.58298,
+        0.51997
+      ]
+    },
+    {
+      "index": 3,
+      "label": "D04",
+      "role": "kinetic",
+      "frequency": 1.7652,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.07833,
+        0.48609,
+        0.6325
+      ]
+    },
+    {
+      "index": 4,
+      "label": "D05",
+      "role": "potential",
+      "frequency": 2.094,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.72319,
+        0.99777,
+        -0.94088
+      ]
+    },
+    {
+      "index": 5,
+      "label": "D06",
+      "role": "projection",
+      "frequency": 2.4228,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.99948,
+        0.36532,
+        -0.00637
+      ]
+    },
+    {
+      "index": 6,
+      "label": "D07",
+      "role": "phase",
+      "frequency": 2.7516,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.76638,
+        -0.68603,
+        0.94512
+      ]
+    },
+    {
+      "index": 7,
+      "label": "D08",
+      "role": "strain",
+      "frequency": 0.6804,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.1427,
+        -0.95073,
+        -0.62258
+      ]
+    },
+    {
+      "index": 8,
+      "label": "D09",
+      "role": "shell",
+      "frequency": 1.0092,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.55371,
+        -0.12524,
+        -0.53081
+      ]
+    },
+    {
+      "index": 9,
+      "label": "D10",
+      "role": "kinetic",
+      "frequency": 1.338,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.96792,
+        0.84385,
+        0.97582
+      ]
+    },
+    {
+      "index": 10,
+      "label": "D11",
+      "role": "potential",
+      "frequency": 1.6668,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.88883,
+        0.84532,
+        -0.11857
+      ]
+    },
+    {
+      "index": 11,
+      "label": "D12",
+      "role": "projection",
+      "frequency": 1.9956,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.35674,
+        -0.12252,
+        -0.89691
+      ]
+    },
+    {
+      "index": 12,
+      "label": "D13",
+      "role": "phase",
+      "frequency": 2.3244,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.35716,
+        -0.94987,
+        0.71544
+      ]
+    },
+    {
+      "index": 13,
+      "label": "D14",
+      "role": "strain",
+      "frequency": 2.6532,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.88903,
+        -0.68802,
+        0.42081
+      ]
+    },
+    {
+      "index": 14,
+      "label": "D15",
+      "role": "shell",
+      "frequency": 0.582,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.96781,
+        0.36277,
+        -0.99548
+      ]
+    },
+    {
+      "index": 15,
+      "label": "D16",
+      "role": "kinetic",
+      "frequency": 0.9108,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.55334,
+        0.99758,
+        0.24166
+      ]
+    },
+    {
+      "index": 16,
+      "label": "D17",
+      "role": "potential",
+      "frequency": 1.2396,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.14314,
+        0.48848,
+        0.83466
+      ]
+    },
+    {
+      "index": 17,
+      "label": "D18",
+      "role": "projection",
+      "frequency": 1.5684,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.76666,
+        -0.58075,
+        -0.7971
+      ]
+    },
+    {
+      "index": 18,
+      "label": "D19",
+      "role": "phase",
+      "frequency": 1.8972,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.99946,
+        -0.98405,
+        -0.30421
+      ]
+    },
+    {
+      "index": 19,
+      "label": "D20",
+      "role": "strain",
+      "frequency": 2.226,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.72288,
+        -0.25896,
+        0.99955
+      ]
+    },
+    {
+      "index": 20,
+      "label": "D21",
+      "role": "shell",
+      "frequency": 2.5548,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.07788,
+        0.76307,
+        -0.36096
+      ]
+    },
+    {
+      "index": 21,
+      "label": "D22",
+      "role": "kinetic",
+      "frequency": 0.4836,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.60681,
+        0.91011,
+        -0.75934
+      ]
+    },
+    {
+      "index": 22,
+      "label": "D23",
+      "role": "potential",
+      "frequency": 0.8124,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.98224,
+        0.01354,
+        0.86628
+      ]
+    },
+    {
+      "index": 23,
+      "label": "D24",
+      "role": "projection",
+      "frequency": 1.1412,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.85707,
+        -0.89855,
+        0.18286
+      ]
+    },
+    {
+      "index": 24,
+      "label": "D25",
+      "role": "phase",
+      "frequency": 1.47,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.2951,
+        -0.78029,
+        -0.98796
+      ]
+    },
+    {
+      "index": 25,
+      "label": "D26",
+      "role": "strain",
+      "frequency": 1.7988,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.41727,
+        0.23272,
+        0.47461
+      ]
+    },
+    {
+      "index": 26,
+      "label": "D27",
+      "role": "shell",
+      "frequency": 2.1276,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.91698,
+        0.97887,
+        0.67213
+      ]
+    },
+    {
+      "index": 27,
+      "label": "D28",
+      "role": "kinetic",
+      "frequency": 2.4564,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.94935,
+        0.60257,
+        -0.92189
+      ]
+    },
+    {
+      "index": 28,
+      "label": "D29",
+      "role": "potential",
+      "frequency": 2.7852,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.49788,
+        -0.46468,
+        -0.05863
+      ]
+    },
+    {
+      "index": 29,
+      "label": "D30",
+      "role": "projection",
+      "frequency": 0.714,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.20734,
+        -0.9991,
+        0.96091
+      ]
+    },
+    {
+      "index": 30,
+      "label": "D31",
+      "role": "phase",
+      "frequency": 1.0428,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.80688,
+        -0.38787,
+        -0.58082
+      ]
+    },
+    {
+      "index": 31,
+      "label": "D32",
+      "role": "strain",
+      "frequency": 1.3716,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.9952,
+        0.66812,
+        -0.57439
+      ]
+    },
+    {
+      "index": 32,
+      "label": "D33",
+      "role": "shell",
+      "frequency": 1.7004,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.67631,
+        0.95799,
+        0.96306
+      ]
+    },
+    {
+      "index": 33,
+      "label": "D34",
+      "role": "kinetic",
+      "frequency": 2.0292,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.01274,
+        0.14935,
+        -0.06651
+      ]
+    },
+    {
+      "index": 34,
+      "label": "D35",
+      "role": "potential",
+      "frequency": 2.358,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.65732,
+        -0.83055,
+        -0.9188
+      ]
+    },
+    {
+      "index": 35,
+      "label": "D36",
+      "role": "projection",
+      "frequency": 2.6868,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.99238,
+        -0.85807,
+        0.67794
+      ]
+    },
+    {
+      "index": 36,
+      "label": "D37",
+      "role": "phase",
+      "frequency": 0.6156,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.82167,
+        0.09834,
+        0.46765
+      ]
+    },
+    {
+      "index": 37,
+      "label": "D38",
+      "role": "strain",
+      "frequency": 0.9444,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.2322,
+        0.94199,
+        -0.98915
+      ]
+    },
+    {
+      "index": 38,
+      "label": "D39",
+      "role": "shell",
+      "frequency": 1.2732,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.47562,
+        0.70548,
+        0.1906
+      ]
+    },
+    {
+      "index": 39,
+      "label": "D40",
+      "role": "kinetic",
+      "frequency": 1.602,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.94103,
+        -0.33999,
+        0.86231
+      ]
+    },
+    {
+      "index": 40,
+      "label": "D41",
+      "role": "potential",
+      "frequency": 1.9308,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.92685,
+        -0.9956,
+        -0.76445
+      ]
+    },
+    {
+      "index": 41,
+      "label": "D42",
+      "role": "projection",
+      "frequency": 2.2596,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.44029,
+        -0.50957,
+        -0.35359
+      ]
+    },
+    {
+      "index": 42,
+      "label": "D43",
+      "role": "phase",
+      "frequency": 2.5884,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.27066,
+        0.56077,
+        0.99975
+      ]
+    },
+    {
+      "index": 43,
+      "label": "D44",
+      "role": "strain",
+      "frequency": 0.5172,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.84366,
+        0.98809,
+        -0.31172
+      ]
+    },
+    {
+      "index": 44,
+      "label": "D45",
+      "role": "shell",
+      "frequency": 0.846,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.9867,
+        0.28238,
+        -0.79232
+      ]
+    },
+    {
+      "index": 45,
+      "label": "D46",
+      "role": "kinetic",
+      "frequency": 1.1748,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.62686,
+        -0.74712,
+        0.83898
+      ]
+    },
+    {
+      "index": 46,
+      "label": "D47",
+      "role": "potential",
+      "frequency": 1.5036,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.05246,
+        -0.91992,
+        0.234
+      ]
+    },
+    {
+      "index": 47,
+      "label": "D48",
+      "role": "projection",
+      "frequency": 1.8324,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.70504,
+        -0.03786,
+        -0.9947
+      ]
+    },
+    {
+      "index": 48,
+      "label": "D49",
+      "role": "phase",
+      "frequency": 2.1612,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.9983,
+        0.88761,
+        0.42795
+      ]
+    },
+    {
+      "index": 49,
+      "label": "D50",
+      "role": "strain",
+      "frequency": 2.49,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.78277,
+        0.79528,
+        0.70991
+      ]
+    },
+    {
+      "index": 50,
+      "label": "D51",
+      "role": "shell",
+      "frequency": 2.8188,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.16831,
+        -0.20898,
+        -0.90037
+      ]
+    },
+    {
+      "index": 51,
+      "label": "D52",
+      "role": "kinetic",
+      "frequency": 0.7476,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.53194,
+        -0.97361,
+        -0.11074
+      ]
+    },
+    {
+      "index": 52,
+      "label": "D53",
+      "role": "potential",
+      "frequency": 1.0764,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        0.96108,
+        -0.62181,
+        0.97407
+      ]
+    },
+    {
+      "index": 53,
+      "label": "D54",
+      "role": "projection",
+      "frequency": 1.4052,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        0.90041,
+        0.443,
+        -0.53748
+      ]
+    },
+    {
+      "index": 54,
+      "label": "D55",
+      "role": "phase",
+      "frequency": 1.734,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        0.38084,
+        0.99984,
+        -0.61639
+      ]
+    },
+    {
+      "index": 55,
+      "label": "D56",
+      "role": "strain",
+      "frequency": 2.0628,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.33282,
+        0.41018,
+        0.94767
+      ]
+    },
+    {
+      "index": 56,
+      "label": "D57",
+      "role": "shell",
+      "frequency": 2.3916,
+      "rotation_pair": "zx",
+      "rgb_basis": [
+        -0.87686,
+        -0.64982,
+        -0.01426
+      ]
+    },
+    {
+      "index": 57,
+      "label": "D58",
+      "role": "kinetic",
+      "frequency": 2.7204,
+      "rotation_pair": "xy",
+      "rgb_basis": [
+        -0.97401,
+        -0.96468,
+        -0.93818
+      ]
+    },
+    {
+      "index": 58,
+      "label": "D59",
+      "role": "potential",
+      "frequency": 0.6492,
+      "rotation_pair": "yz",
+      "rgb_basis": [
+        -0.57475,
+        -0.17336,
+        0.63859
+      ]
+    }
+  ]
+}

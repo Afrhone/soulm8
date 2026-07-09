@@ -1,0 +1,9 @@
+{
+  "bundle": "shader-3d-59d-flowmux-bundle",
+  "max_dimensions": 59,
+  "source_dimensions": 3,
+  "webgl": "WebGL2 / GLSL ES 3.00",
+  "flowmux_indexed_videos": 27,
+  "flowmux_total_video_mb": 187.955,
+  "entrypoint": "index.html"
+}

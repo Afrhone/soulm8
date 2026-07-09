@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shader 3D → 59D FLOWMUX</title>
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <main id="app">
+    <canvas id="glCanvas" aria-label="3D to 59D shader canvas"></canvas>
+    <section id="hud" class="panel">
+      <header>
+        <div>
+          <h1>3D → 59D FLOWMUX</h1>
+          <p>latent raymarch manifold · WebGL2 shader lab</p>
+        </div>
+        <button id="toggleUi" title="Hide controls">✦</button>
+      </header>
+
+      <div class="grid two">
+        <label>Dimensions <output id="dimOut">59</output>
+          <input id="dimCount" type="range" min="3" max="59" step="1" value="59" />
+        </label>
+        <label>Ray steps <output id="stepsOut">72</output>
+          <input id="raySteps" type="range" min="16" max="128" step="1" value="72" />
+        </label>
+        <label>Fold <output id="foldOut">1.16</output>
+          <input id="fold" type="range" min="0" max="3" step="0.01" value="1.16" />
+        </label>
+        <label>Strain <output id="strainOut">0.72</output>
+          <input id="strain" type="range" min="0" max="2" step="0.01" value="0.72" />
+        </label>
+        <label>Density <output id="densityOut">0.82</output>
+          <input id="density" type="range" min="0.05" max="2" step="0.01" value="0.82" />
+        </label>
+        <label>Exposure <output id="exposureOut">1.06</output>
+          <input id="exposure" type="range" min="0.2" max="3" step="0.01" value="1.06" />
+        </label>
+        <label>Time scale <output id="timeScaleOut">1.00</output>
+          <input id="timeScale" type="range" min="0" max="3" step="0.01" value="1" />
+        </label>
+        <label>Video mix <output id="videoMixOut">0.00</output>
+          <input id="videoMix" type="range" min="0" max="1" step="0.01" value="0" />
+        </label>
+      </div>
+
+      <div class="grid two compact">
+        <label>Projection
+          <select id="projection">
+            <option value="0">spherical</option>
+            <option value="1">toroidal</option>
+            <option value="2">lattice</option>
+            <option value="3">lagrangian</option>
+            <option value="4">flowmux</option>
+          </select>
+        </label>
+        <label>Palette
+          <select id="palette">
+            <option value="0">aurora</option>
+            <option value="1">blackbody</option>
+            <option value="2">spectra</option>
+            <option value="3">ice-rhone</option>
+            <option value="4">afrho-cypher</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="buttons">
+        <button data-preset="core59">Core 59D</button>
+        <button data-preset="flowmux">FLOWMUX</button>
+        <button data-preset="europa">Europa ice</button>
+        <button data-preset="lowgpu">Low GPU</button>
+        <button id="pauseBtn">Pause</button>
+      </div>
+
+      <details>
+        <summary>Video texture</summary>
+        <p class="small">Select any local MP4/WebM. Or import FLOWMUX videos with <code>tools/import_flowmux.py</code>, then load the manifest.</p>
+        <div class="buttons">
+          <input id="videoFile" type="file" accept="video/mp4,video/webm,video/*" />
+          <button id="loadManifest">Load FLOWMUX manifest</button>
+          <select id="manifestVideos"></select>
+        </div>
+      </details>
+
+      <details open>
+        <summary>Live field</summary>
+        <canvas id="dimGraph" width="520" height="116"></canvas>
+        <pre id="stats">booting…</pre>
+      </details>
+    </section>
+
+    <footer id="footer">drag/touch to bend the manifold · press H to hide controls · press S to save PNG</footer>
+  </main>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

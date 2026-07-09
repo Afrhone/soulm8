@@ -1,0 +1,22 @@
+{
+  "core59": {
+    "description": "Maximum dimensional lift with Lagrangian projection.",
+    "dimCount": 59,
+    "projection": "lagrangian"
+  },
+  "flowmux": {
+    "description": "High fold ribbon flow designed for video texture modulation.",
+    "dimCount": 59,
+    "projection": "flowmux"
+  },
+  "europa": {
+    "description": "Icy shell resonance; slower, glacier-like field.",
+    "dimCount": 33,
+    "projection": "spherical"
+  },
+  "lowgpu": {
+    "description": "Conservative GPU path.",
+    "dimCount": 18,
+    "projection": "spherical"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "source": "FLOWMUX.zip",
+  "generated_at_unix": 1782379794,
+  "video_count": 27,
+  "total_video_bytes": 197085413,
+  "total_video_mb": 187.955,
+  "note": "Videos are not embedded in this bundle. Run tools/import_flowmux.py /path/to/FLOWMUX.zip to extract local optional video textures.",
+  "entries": [
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_321c7ac0-4a9c-45d0-b3c7-6878161d4ca8_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_321c7ac0-4a9c-45d0-b3c7-6878161d4ca8_generated_video.MP4",
+      "size_bytes": 7692533,
+      "size_mb": 7.336
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_d8890e00-18fe-46e8-9e07-48c0230708b7_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_d8890e00-18fe-46e8-9e07-48c0230708b7_generated_video.MP4",
+      "size_bytes": 6845856,
+      "size_mb": 6.529
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_affd3a64-9098-4e39-b3f5-2b3dcf953645_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_affd3a64-9098-4e39-b3f5-2b3dcf953645_generated_video.MP4",
+      "size_bytes": 5178257,
+      "size_mb": 4.938
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_252d4cee-1001-4331-889a-7f33ab7a4516_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_252d4cee-1001-4331-889a-7f33ab7a4516_generated_video.MP4",
+      "size_bytes": 2572713,
+      "size_mb": 2.454
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_47ffe337-e738-4393-9881-f6f3e25a0327_generated_video 2.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_47ffe337-e738-4393-9881-f6f3e25a0327_generated_video 2.MP4",
+      "size_bytes": 5814739,
+      "size_mb": 5.545
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_a6c4bf09-ac7c-4984-9fc0-08635e73ca59_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_a6c4bf09-ac7c-4984-9fc0-08635e73ca59_generated_video.MP4",
+      "size_bytes": 12489181,
+      "size_mb": 11.911
+    },
+    {
+      "path": "FLOWMUX/_imagine-public_share-videos_36239a68-9157-455f-bcbb-93134d466852.MP4",
+      "filename": "_imagine-public_share-videos_36239a68-9157-455f-bcbb-93134d466852.MP4",
+      "size_bytes": 8459495,
+      "size_mb": 8.068
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_800e5908-bfda-4132-a8b7-1122f7662e3c_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_800e5908-bfda-4132-a8b7-1122f7662e3c_generated_video.MP4",
+      "size_bytes": 5550791,
+      "size_mb": 5.294
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_7f2cfc9d-4479-45ae-904b-16cdfebad434_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_7f2cfc9d-4479-45ae-904b-16cdfebad434_generated_video.MP4",
+      "size_bytes": 9311181,
+      "size_mb": 8.88
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_23f23a06-a80a-4b1a-8f99-3559b864e83e_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_23f23a06-a80a-4b1a-8f99-3559b864e83e_generated_video.MP4",
+      "size_bytes": 10651566,
+      "size_mb": 10.158
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_1feac35b-19a4-42f4-b82a-0b74549f1f6d_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_1feac35b-19a4-42f4-b82a-0b74549f1f6d_generated_video.MP4",
+      "size_bytes": 3500739,
+      "size_mb": 3.339
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_d5b738f0-5cbd-4de8-aa73-177d1b955599_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_d5b738f0-5cbd-4de8-aa73-177d1b955599_generated_video.MP4",
+      "size_bytes": 4930446,
+      "size_mb": 4.702
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_50361acb-555d-4f05-9ddc-a811a5c2e630_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_50361acb-555d-4f05-9ddc-a811a5c2e630_generated_video.MP4",
+      "size_bytes": 5935432,
+      "size_mb": 5.66
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_646ba61f-55b3-4c77-bed5-246ab027de2d_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_646ba61f-55b3-4c77-bed5-246ab027de2d_generated_video.MP4",
+      "size_bytes": 2935400,
+      "size_mb": 2.799
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_17b7dd08-c8dc-4647-94b2-6e32844d5c4d_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_17b7dd08-c8dc-4647-94b2-6e32844d5c4d_generated_video.MP4",
+      "size_bytes": 2473548,
+      "size_mb": 2.359
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_378ef170-539e-4717-a1a4-0a4536e1ae96_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_378ef170-539e-4717-a1a4-0a4536e1ae96_generated_video.MP4",
+      "size_bytes": 2100711,
+      "size_mb": 2.003
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_8374d78d-b107-4db9-8d0d-bb27c681ef6c_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_8374d78d-b107-4db9-8d0d-bb27c681ef6c_generated_video.MP4",
+      "size_bytes": 9076934,
+      "size_mb": 8.656
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_b606a600-9014-4f81-af84-ada6cc9c7c34_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_b606a600-9014-4f81-af84-ada6cc9c7c34_generated_video.MP4",
+      "size_bytes": 4300507,
+      "size_mb": 4.101
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_97643395-ebf2-401e-90ea-705e0c0037bd_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_97643395-ebf2-401e-90ea-705e0c0037bd_generated_video.MP4",
+      "size_bytes": 14798932,
+      "size_mb": 14.113
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_f350546a-af23-4d42-8e7a-d3b32a963b17_generated_video 2.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_f350546a-af23-4d42-8e7a-d3b32a963b17_generated_video 2.MP4",
+      "size_bytes": 21975124,
+      "size_mb": 20.957
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_2594c0eb-acac-4314-914a-0cfc15403b68_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_2594c0eb-acac-4314-914a-0cfc15403b68_generated_video.MP4",
+      "size_bytes": 6849945,
+      "size_mb": 6.533
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_8b9993cc-cfcb-434a-ae84-4b530c822f70_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_8b9993cc-cfcb-434a-ae84-4b530c822f70_generated_video.MP4",
+      "size_bytes": 7929367,
+      "size_mb": 7.562
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_59916bb0-2699-4a30-81ce-d582fbbc167d_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_59916bb0-2699-4a30-81ce-d582fbbc167d_generated_video.MP4",
+      "size_bytes": 12169902,
+      "size_mb": 11.606
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_47ffe337-e738-4393-9881-f6f3e25a0327_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_47ffe337-e738-4393-9881-f6f3e25a0327_generated_video.MP4",
+      "size_bytes": 5814739,
+      "size_mb": 5.545
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_4b463eea-cfba-45ed-9a96-206569d38687_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_4b463eea-cfba-45ed-9a96-206569d38687_generated_video.MP4",
+      "size_bytes": 4336452,
+      "size_mb": 4.136
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_e34593e8-d262-43d3-bbf9-a7c6e81008b4_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_e34593e8-d262-43d3-bbf9-a7c6e81008b4_generated_video.MP4",
+      "size_bytes": 3957661,
+      "size_mb": 3.774
+    },
+    {
+      "path": "FLOWMUX/_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_84a20242-63c0-4e5f-91fa-3f3fb7688a13_generated_video.MP4",
+      "filename": "_users_a98bf5a2-295f-4980-aa25-b14b3f0f50c0_generated_84a20242-63c0-4e5f-91fa-3f3fb7688a13_generated_video.MP4",
+      "size_bytes": 9433262,
+      "size_mb": 8.996
+    }
+  ]
+}

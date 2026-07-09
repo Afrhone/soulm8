@@ -1,0 +1,19 @@
+{
+  "name": "shader-3d-59d-flowmux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-contained WebGL2 3D to 59D hyperprojection shader lab with FLOWMUX video texture support.",
+  "scripts": {
+    "serve": "python3 server.py",
+    "validate": "python3 tools/validate_bundle.py"
+  },
+  "keywords": [
+    "webgl2",
+    "glsl",
+    "shader",
+    "59d",
+    "raymarch",
+    "flowmux",
+    "generative-art"
+  ]
+}
